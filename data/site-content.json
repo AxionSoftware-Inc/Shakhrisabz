@@ -1,0 +1,608 @@
+{
+  "site": {
+    "name": "Shahrisabz Tourism & Infrastructure",
+    "brand": "SHAHRISABZ.",
+    "domain": "https://shahrisabz.uz",
+    "defaultTitle": "Shahrisabz Tourism Portal",
+    "titleTemplate": "%s | Shahrisabz Tourism",
+    "description": "Shahrisabz shahrining turizm salohiyati, mehmonxonalar, yirik infratuzilma loyihalari va sayohat uchun amaliy malumotlar jamlangan rasmiy portal.",
+    "keywords": [
+      "Shahrisabz",
+      "Turizm",
+      "Uzbekistan Travel",
+      "Oqsaroy",
+      "Mehmonxona",
+      "Infrastructure",
+      "Qashqadaryo"
+    ]
+  },
+  "navigation": [
+    {
+      "label": "Bosh sahifa",
+      "href": "/"
+    },
+    {
+      "label": "Tarix",
+      "href": "/history"
+    },
+    {
+      "label": "Turizm obyektlari",
+      "href": "/places"
+    },
+    {
+      "label": "Mehmonxonalar",
+      "href": "/hotels"
+    },
+    {
+      "label": "Yirik loyihalar",
+      "href": "/projects"
+    },
+    {
+      "label": "Galereya",
+      "href": "/gallery"
+    },
+    {
+      "label": "Biz haqimizda",
+      "href": "/about"
+    },
+    {
+      "label": "Aloqa",
+      "href": "/contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "UNESCO merosi va zamonaviy rivojlanish",
+    "title": "Shahrisabz: tarix, turizm va kelajak loyihalari markazi",
+    "description": "Amir Temur yurti bo'lgan qadimiy Shahrisabzga xush kelibsiz. Portal orqali diqqatga sazovor maskanlar, mehmonxonalar va infratuzilma yangilanishlarini bir joyda kuzating.",
+    "primaryCta": {
+      "label": "Turizm obyektlarini ko'rish",
+      "href": "/places"
+    },
+    "secondaryCta": {
+      "label": "Yirik loyihalar",
+      "href": "/projects"
+    },
+    "backgroundImage": "https://images.unsplash.com/photo-1588665727715-430c5112fa3e?q=80&w=2200&auto=format&fit=crop"
+  },
+  "stats": [
+    {
+      "label": "Turizm obyekti",
+      "value": "18+"
+    },
+    {
+      "label": "Mehmonxona va hostellar",
+      "value": "40+"
+    },
+    {
+      "label": "Yillik tashrif buyuruvchilar",
+      "value": "500K+"
+    },
+    {
+      "label": "Yirik loyiha",
+      "value": "12"
+    }
+  ],
+  "homeHighlights": [
+    {
+      "title": "Tarixiy markaz",
+      "description": "Oqsaroy, Dorut Tilovat va Dorussaodat kabi obidalar orqali temuriylar davri me'moriy merosini yaqindan his eting."
+    },
+    {
+      "title": "Sayohatchi uchun qulaylik",
+      "description": "Transport, joylashuv, gid xizmati va mehmonxona tanlash bo'yicha amaliy ma'lumotlar bitta platformada."
+    },
+    {
+      "title": "Rivojlanayotgan shahar",
+      "description": "Yo'l, jamoat makonlari, turizm klasterlari va ekologik yo'nalishlarda amalga oshirilayotgan yirik infratuzilma loyihalari bilan tanishing."
+    }
+  ],
+  "history": {
+    "title": "Shahrisabzning tarixiy ahamiyati",
+    "description": "Qadimiy Kesh nomi bilan tanilgan Shahrisabz ming yillik tarixga ega bo'lib, Markaziy Osiyo sivilizatsiyasining muhim markazlaridan biri hisoblanadi.",
+    "cards": [
+      {
+        "slug": "qadimgi-kesh",
+        "title": "Qadimgi Kesh",
+        "description": "Miloddan avvalgi davrlardayoq shakllangan shahar Buyuk Ipak yo'li bo'ylab savdo va madaniyat chorrahasi vazifasini bajargan.",
+        "period": "Mil. avv. VIII-VII asr - XII asr",
+        "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1800&auto=format&fit=crop",
+        "longDescription": "Kesh vohasi qadimdan dehqonchilik, hunarmandchilik va savdo aloqalari rivojlangan hudud sifatida tanilgan. Arxeologik qatlamlar shaharda dastlabki urban markazlar barvaqt shakllanganini ko'rsatadi. Qadimgi Kesh nafaqat mintaqaviy iqtisodiy markaz, balki madaniy va ilmiy almashinuv nuqtasi sifatida ham rivojlanib, keyingi davr shaharsozligining asosini yaratgan.",
+        "highlights": [
+          "Ipak yo'li savdo yo'nalishlari bilan bog'langan hudud",
+          "Ilk shahar devorlari va mahalla tuzilmalari",
+          "Hunarmandchilik va bozor tizimining shakllanishi"
+        ]
+      },
+      {
+        "slug": "temuriylar-davri",
+        "title": "Temuriylar davri",
+        "description": "XIV-XV asrlarda Shahrisabz Amir Temur saltanatining eng muhim shaharlaridan biriga aylandi va ulkan me'moriy inshootlar qad rostladi.",
+        "period": "XIV-XV asr",
+        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1800&auto=format&fit=crop",
+        "longDescription": "Amir Temur davrida Shahrisabz siyosiy, harbiy va madaniy strategiyada alohida o'rin egalladi. Oqsaroy, Dorussaodat va Dorut Tilovat kabi ansambllar shu davrning me'moriy kuchini ifodaladi. Shahar infratuzilmasi qayta tashkil etilib, saroy, masjid va madrasa atrofida yangi urban markazlar paydo bo'ldi.",
+        "highlights": [
+          "Oqsaroy va sulolaviy majmualar qurilishi",
+          "Shahar markazining me'moriy qayta tashkil etilishi",
+          "Mintaqaviy siyosiy boshqaruvdagi strategik rol"
+        ]
+      },
+      {
+        "slug": "unesco-merosi",
+        "title": "UNESCO obyekti",
+        "description": "2000-yilda shaharning tarixiy markazi UNESCOning Butunjahon merosi ro'yxatiga kiritilib, xalqaro miqyosda e'tirof etildi.",
+        "period": "2000-yildan hozirgacha",
+        "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1800&auto=format&fit=crop",
+        "longDescription": "UNESCO ro'yxatiga kiritilishi bilan Shahrisabz tarixiy markazi global miqyosda himoya qilinadigan madaniy hudud maqomini oldi. Bu jarayon restavratsiya, konservatsiya va turistik boshqaruv standartlarini yangilashga turtki berdi. Hozirgi bosqichda tarixiy merosni saqlash raqamli monitoring, urban rejalashtirish va mahalliy hamjamiyat ishtiroki bilan birga olib borilmoqda.",
+        "highlights": [
+          "Xalqaro meros maqomi va himoya mexanizmlari",
+          "Restavratsiya va konservatsiya dasturlari",
+          "Turizm oqimini barqaror boshqarish strategiyasi"
+        ]
+      }
+    ],
+    "subtitle": "Keshdan Shahrisabzgacha bo'lgan tarixiy yo'l, temuriylar merosi va bugungi saqlash strategiyasi.",
+    "heroImage": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=2200&auto=format&fit=crop",
+    "quote": "Shahrisabz tarixini saqlash bu faqat o'tmishni emas, kelajakni ham himoya qilishdir.",
+    "timeline": [
+      {
+        "period": "Mil. avv. VIII-VII asr",
+        "title": "Qadimgi Kesh shakllanishi",
+        "description": "Arxeologik manbalarga ko'ra, vohada ilk urban markazlar paydo bo'lib, savdo yo'llari bilan bog'langan hudud shakllandi."
+      },
+      {
+        "period": "XIII-XIV asr",
+        "title": "Mintaqaviy siyosiy markaz",
+        "description": "Shahar hududi Markaziy Osiyodagi asosiy siyosiy-iqtisodiy yo'nalishlardan biriga aylandi."
+      },
+      {
+        "period": "1380-1404",
+        "title": "Temuriylar me'moriy yuksalishi",
+        "description": "Amir Temur farmoni bilan Oqsaroy kabi ulkan inshootlar qurilib, shahar me'moriy identiteti shakllandi."
+      },
+      {
+        "period": "2000-yil",
+        "title": "UNESCO e'tirofi",
+        "description": "Shahrisabz tarixiy markazi UNESCO Butunjahon merosi ro'yxatiga kiritildi va xalqaro himoya maqomini oldi."
+      },
+      {
+        "period": "2020-yildan hozirgacha",
+        "title": "Restavratsiya va raqamli turizm",
+        "description": "Tarixiy obyektlarni saqlash, turistik yo'nalishlarni tizimlashtirish va raqamli platformalarga integratsiya ishlari kuchaydi."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Oqsaroy",
+        "fact": "Temuriylar davrining eng ulkan saroy me'morchilik namunasi."
+      },
+      {
+        "name": "Dorut Tilovat",
+        "fact": "Diniy-ma'rifiy markaz sifatida shahar ruhiy hayotini aks ettiradi."
+      },
+      {
+        "name": "Dorussaodat",
+        "fact": "Sulolaviy xotira va maqbara me'morchiligi ansambli."
+      },
+      {
+        "name": "Chubin madrasasi",
+        "fact": "Madaniy meros va mahalliy ustachilik an'analarini bog'lovchi obyekt."
+      }
+    ]
+  },
+  "about": {
+    "title": "Portal haqida",
+    "subtitle": "Shahrisabz turizm va infratuzilma bo'yicha raqamli ma'lumotlar markazi",
+    "mission": "Mahalliy va xorijiy sayyohlar uchun ishonchli, tushunarli va amaliy ma'lumot taqdim etish orqali Shahrisabzning turizm salohiyatini oshirish.",
+    "vision": "Shahar bo'yicha turizm yo'nalishlari, joylashuv xizmatlari va infratuzilma rivojlanishini ochiq ma'lumotlar asosida yoritadigan yetakchi hududiy platformaga aylanish.",
+    "values": [
+      "Aniq ma'lumot va ochiqlik",
+      "Tarixiy merosni asrash",
+      "Sayyoh uchun qulaylik",
+      "Barqaror shahar rivoji"
+    ]
+  },
+  "contact": {
+    "address": "O'zbekiston, Qashqadaryo viloyati, Shahrisabz shahri, Ipak yo'li ko'chasi, 1-uy",
+    "phone": [
+      "+998 75 555 55 55",
+      "+998 90 123 45 67"
+    ],
+    "email": "info@shahrisabz-tourism.uz",
+    "workHours": "Dushanba-Shanba: 09:00 - 18:00",
+    "mapUrl": "https://maps.google.com/?q=Shahrisabz"
+  },
+  "places": [
+    {
+      "slug": "oqsaroy",
+      "name": "Oqsaroy majmuasi",
+      "category": "Me'moriy meros",
+      "shortDescription": "Amir Temur davrida bunyod etilgan ulkan saroy peshtoqlari Shahrisabzning ramziga aylangan.",
+      "longDescription": "Oqsaroy Amir Temur tomonidan XIV asr oxirida qurdirilgan yirik saroy majmuasi bo'lib, uning peshtoq qoldiqlari bugun ham shahar manzarasining markaziy qismi hisoblanadi. Majmua nafaqat siyosiy markaz, balki o'z davrining yuksak me'moriy va muhandislik yutug'i sifatida qadrlanadi.",
+      "highlights": [
+        "70 metrga yaqin peshtoq qoldiqlari",
+        "Kechki yoritish shoulari",
+        "Tarixiy markaz bo'ylab piyoda yo'nalish"
+      ],
+      "location": "Shahrisabz markazi",
+      "buildYear": "1380-1404",
+      "visitDuration": "1-1.5 soat",
+      "rating": 4.9,
+      "bestSeason": "Mart-iyun, sentabr-noyabr",
+      "mapUrl": "https://maps.google.com/?q=Oqsaroy,Shakhrisabz",
+      "images": [
+        "https://images.unsplash.com/photo-1542384701-c0e46e0eda04?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1572986481747-81ecb4c9ded6?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1588665727715-430c5112fa3e?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "dorut-tilovat",
+      "name": "Dorut Tilovat majmuasi",
+      "category": "Ziyorat va tarix",
+      "shortDescription": "Shamsiddin Kulol maqbarasi va Ko'k Gumbaz masjidini o'z ichiga olgan diniy-ma'rifiy ansambl.",
+      "longDescription": "Dorut Tilovat majmuasi Shahrisabzning eng muhim tarixiy va diniy maskanlaridan biri bo'lib, u yerda Amir Temur sulolasi bilan bog'liq ko'plab tarixiy inshootlar joylashgan. Majmua hududi ziyorat, ilm-ma'rifat va me'moriy tadqiqotlar uchun muhim markaz hisoblanadi.",
+      "highlights": [
+        "Ko'k Gumbaz jome masjidi",
+        "Shamsiddin Kulol maqbarasi",
+        "Milliy gidlar bilan ekskursiya"
+      ],
+      "location": "Ipak yo'li ko'chasi",
+      "buildYear": "XIV asr",
+      "visitDuration": "1 soat",
+      "rating": 4.8,
+      "bestSeason": "Yil davomida",
+      "mapUrl": "https://maps.google.com/?q=Dorut+Tilovat,Shakhrisabz",
+      "images": [
+        "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1564858739199-8ee861fca315?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1542384701-c0e46e0eda04?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "dorussaodat",
+      "name": "Dorussaodat majmuasi",
+      "category": "Tarixiy obida",
+      "shortDescription": "Amir Temur sulolasi bilan bog'liq maqbaralar va diniy inshootlar majmuasi.",
+      "longDescription": "Dorussaodat majmuasi Amir Temurning o'g'li Jahongir Mirzo xotirasi uchun bunyod etilgan va keyinchalik yirik diniy-ma'muriy hudud sifatida rivojlangan. Bu yer Shahrisabz tarixiy topografiyasini o'rganishda eng muhim nuqtalardan biridir.",
+      "highlights": [
+        "Temuriylar davri maqbara arxitekturasi",
+        "Hazrat Imom masjidi yaqinligi",
+        "Tarixiy ekskursiyalar uchun asosiy nuqta"
+      ],
+      "location": "Eski shahar hududi",
+      "buildYear": "1376",
+      "visitDuration": "45-60 daqiqa",
+      "rating": 4.8,
+      "bestSeason": "Aprel-iyun",
+      "mapUrl": "https://maps.google.com/?q=Dorussaodat,Shakhrisabz",
+      "images": [
+        "https://images.unsplash.com/photo-1564858739199-8ee861fca315?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1572986481747-81ecb4c9ded6?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "hisorak-suv-ombori",
+      "name": "Hisorak suv ombori",
+      "category": "Ekoturizm",
+      "shortDescription": "Tog' bag'ridagi yirik suv inshooti va manzarali dam olish maskani.",
+      "longDescription": "Hisorak suv ombori Shahrisabz tumani tog'li hududida joylashgan bo'lib, tabiiy manzarasi, qayiq sayrlari va faol hordiq imkoniyatlari bilan mashhur. Bu hudud shahar turizmini tabiat yo'nalishi bilan boyitadigan asosiy nuqtalardan biridir.",
+      "highlights": [
+        "Qayiq va suv bo'yida dam olish",
+        "Tog' manzarali foto zonalar",
+        "Oilaviy piknik uchun qulay hudud"
+      ],
+      "location": "Miraki yo'nalishi",
+      "buildYear": "1988",
+      "visitDuration": "2-4 soat",
+      "rating": 4.7,
+      "bestSeason": "May-sentabr",
+      "mapUrl": "https://maps.google.com/?q=Hisorak+Reservoir,Shakhrisabz",
+      "images": [
+        "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1623718649590-111dcebef44d?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "chubin-madrasasi",
+      "name": "Chubin madrasasi",
+      "category": "Muzey va madaniyat",
+      "shortDescription": "Yog'och o'ymakorligi an'analari bilan mashhur tarixiy madrasa-muzey obyekti.",
+      "longDescription": "XVI-XVII asrlarga oid Chubin madrasasi Shahrisabzning madaniy meros yo'nalishida alohida o'rin tutadi. Hozirda bu hududda ekspozitsiya va mahalliy hunarmandchilik ko'rgazmalari tashkil etiladi.",
+      "highlights": [
+        "Muzey eksponatlari",
+        "Hunarmandchilik ko'rgazmalari",
+        "Tarixiy shahar bo'ylab marshrutga ulangan"
+      ],
+      "location": "Markaziy tarixiy hudud",
+      "buildYear": "XVI-XVII asr",
+      "visitDuration": "40 daqiqa",
+      "rating": 4.5,
+      "bestSeason": "Yil davomida",
+      "mapUrl": "https://maps.google.com/?q=Shakhrisabz+museum",
+      "images": [
+        "https://images.unsplash.com/photo-1590845947376-2638caa89309?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1542384701-c0e46e0eda04?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "koba-karvonsaroy",
+      "name": "Koba karvonsaroy",
+      "category": "Ipak yo'li merosi",
+      "shortDescription": "Qadimiy savdo yo'lidagi karvonsaroy an'anasini aks ettiruvchi tarixiy maskan.",
+      "longDescription": "Koba karvonsaroyi Buyuk Ipak yo'li bo'ylab o'tgan savdogarlar uchun xizmat qilgan tarixiy inshoot sifatida tanilgan. Bugungi kunda hudud suvenir savdosi, milliy hunarmandchilik va sayyohlar uchun madaniy markaz sifatida qayta jonlanmoqda.",
+      "highlights": [
+        "Milliy suvenir rastalari",
+        "Mahalliy hunarmandlar bilan uchrashuv",
+        "Tarixiy savdo yo'li hikoyalari"
+      ],
+      "location": "Markaziy bozor atrofida",
+      "buildYear": "XVI asr",
+      "visitDuration": "1 soat",
+      "rating": 4.6,
+      "bestSeason": "Mart-oktabr",
+      "mapUrl": "https://maps.google.com/?q=Shakhrisabz+caravanserai",
+      "images": [
+        "https://images.unsplash.com/photo-1588665727715-430c5112fa3e?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1623718649590-111dcebef44d?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "slug": "oqsaroy-plaza",
+      "name": "Oqsaroy Plaza Hotel",
+      "type": "Boutique Hotel",
+      "stars": 5,
+      "rating": 4.9,
+      "priceFrom": 95,
+      "currency": "USD",
+      "distanceToCenter": "0.8 km",
+      "summary": "Tarixiy markazga yaqin premium mehmonxona, oilaviy va biznes sayohatlar uchun qulay.",
+      "description": "Oqsaroy Plaza Hotel zamonaviy xonalar, konferensiya zali va mahalliy taomlar restorani bilan Shahrisabz markazida joylashgan. Mehmonxona Oqsaroy majmuasiga piyoda borish masofasida bo'lib, sayyohlar uchun transport va ekskursiya xizmatlarini ham taqdim etadi.",
+      "amenities": [
+        "Bepul nonushta",
+        "Wi-Fi",
+        "Aeroport transferi",
+        "Konferensiya zali",
+        "Spa va fitnes"
+      ],
+      "address": "Ipak yo'li ko'chasi, 18-uy, Shahrisabz",
+      "phone": "+998 75 555 12 12",
+      "mapUrl": "https://maps.google.com/?q=Shahrisabz+hotel",
+      "images": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1542314831-c53cd3816002?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1623718649590-111dcebef44d?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "temur-star-inn",
+      "name": "Temur Star Inn",
+      "type": "City Hotel",
+      "stars": 4,
+      "rating": 4.7,
+      "priceFrom": 58,
+      "currency": "USD",
+      "distanceToCenter": "1.2 km",
+      "summary": "Shahar bo'ylab sayohat qiluvchilar uchun qulay narx va markazga tez chiqish imkoniyati.",
+      "description": "Temur Star Inn qisqa muddatli tashriflar uchun optimallashtirilgan mehmonxona bo'lib, xonalarida ish stoli, tezkor internet va 24/7 qabul xizmati mavjud. Mehmonxona oldidan asosiy turistik yo'nalishlarga transport qatnovi yo'lga qo'yilgan.",
+      "amenities": [
+        "24/7 reception",
+        "Bepul parking",
+        "Restoran",
+        "Laundry",
+        "Gid bron qilish"
+      ],
+      "address": "Temuriylar shoh ko'chasi, 7-uy, Shahrisabz",
+      "phone": "+998 75 555 21 21",
+      "mapUrl": "https://maps.google.com/?q=Shahrisabz+inn",
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-c53cd3816002?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "kesh-heritage-guesthouse",
+      "name": "Kesh Heritage Guesthouse",
+      "type": "Family Guesthouse",
+      "stars": 4,
+      "rating": 4.8,
+      "priceFrom": 42,
+      "currency": "USD",
+      "distanceToCenter": "0.6 km",
+      "summary": "Milliy uslubdagi mehmon uyi, mahalliy madaniyatni yaqindan his qilish uchun mos variant.",
+      "description": "Kesh Heritage Guesthouse hovlili milliy uslubdagi uy konsepsiyasida faoliyat yuritadi. Mehmonlar uchun milliy nonushta, pazandachilik master-klassi va tarixiy markaz bo'ylab kichik guruh ekskursiyalari taklif etiladi.",
+      "amenities": [
+        "Milliy nonushta",
+        "Ichki hovli",
+        "Pazandachilik darslari",
+        "Velosiped ijarasi",
+        "Airport pickup"
+      ],
+      "address": "Chorsu mahallasi, 24-uy, Shahrisabz",
+      "phone": "+998 90 700 44 22",
+      "mapUrl": "https://maps.google.com/?q=Shahrisabz+guesthouse",
+      "images": [
+        "https://images.unsplash.com/photo-1623718649590-111dcebef44d?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "hisorak-eco-resort",
+      "name": "Hisorak Eco Resort",
+      "type": "Eco Resort",
+      "stars": 4,
+      "rating": 4.6,
+      "priceFrom": 76,
+      "currency": "USD",
+      "distanceToCenter": "18 km",
+      "summary": "Hisorak yo'nalishidagi tabiat bag'rida joylashgan dam olish maskani.",
+      "description": "Hisorak Eco Resort tog' manzarasi, trekking marshrutlari va oilaviy dam olish infratuzilmasi bilan ajralib turadi. Bu maskan shahar turizmini eko-yo'nalish bilan birlashtiruvchi eng mashhur joylardan biri.",
+      "amenities": [
+        "Trekking marshrutlari",
+        "Outdoor cafe",
+        "Family cottages",
+        "Boat tour booking",
+        "Bonfire area"
+      ],
+      "address": "Hisorak yo'li, Miraki hududi",
+      "phone": "+998 90 811 10 10",
+      "mapUrl": "https://maps.google.com/?q=Hisorak+eco+resort",
+      "images": [
+        "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1600&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "historic-core-pedestrian-zone",
+      "name": "Tarixiy markaz piyodalar zonasi",
+      "status": "Jarayonda",
+      "sector": "Urban redevelopment",
+      "budget": "320 mlrd so'm",
+      "timeline": "2025-2027",
+      "location": "Oqsaroy va Dorut Tilovat oralig'i",
+      "summary": "Tarixiy obidalar atrofida piyodalar uchun xavfsiz va zamonaviy jamoat makoni yaratish loyihasi.",
+      "description": "Loyiha doirasida avtomobil qatnovi qayta tashkil etilib, piyodalar yo'laklari, yoritish tizimi, ochiq ko'rgazma zonalari va turistik navigatsiya belgilarini o'rnatish rejalashtirilgan. Maqsad tarixiy hududni sayyohlar uchun yanada qulay va xavfsiz qilishdan iborat.",
+      "highlights": [
+        "5.4 km yangi piyoda yo'lak",
+        "Aqlli yoritish va videokuzatuv",
+        "Ko'cha savdosi uchun standart pavilonlar"
+      ],
+      "impact": [
+        "Sayyohlar oqimini kunlik 22% oshirish",
+        "Tarixiy hududda transport bosimini kamaytirish",
+        "Kichik biznes uchun yangi savdo nuqtalari"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1470004914212-05527e49370b?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "shahrisabz-smart-transport-hub",
+      "name": "Shahrisabz Smart Transport Hub",
+      "status": "Boshlanish arafasida",
+      "sector": "Transport",
+      "budget": "410 mlrd so'm",
+      "timeline": "2026-2028",
+      "location": "Janubiy kirish darvozasi",
+      "summary": "Shaharlararo avtobus, mahalliy shuttle va taksi xizmatlarini birlashtiradigan transport tuguni.",
+      "description": "Yangi transport xabi keluvchi sayyohlar oqimini markazlashgan tarzda boshqarish, tirbandlikni kamaytirish va turistik zonalarga tezkor ulanishni ta'minlash uchun ishlab chiqilgan. Loyiha raqamli chipta tizimi va real-time jadval monitoringini ham qamrab oladi.",
+      "highlights": [
+        "Kuniga 15 ming yo'lovchiga xizmat",
+        "Raqamli chipta va navigatsiya tizimi",
+        "E-avtobuslar uchun quvvatlash punktlari"
+      ],
+      "impact": [
+        "Shahar markazidagi tirbandlikni 18% kamaytirish",
+        "Turizm obyektlariga yetib borish vaqtini qisqartirish",
+        "Transport xizmatlarida bir martalik platforma"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "green-ring-eco-corridor",
+      "name": "Green Ring Eco Corridor",
+      "status": "Jarayonda",
+      "sector": "Environment",
+      "budget": "185 mlrd so'm",
+      "timeline": "2024-2026",
+      "location": "Shahar atrofi va Hisorak yo'nalishi",
+      "summary": "Shahar atrofida yashil yo'laklar, veloyo'lak va dam olish maskanlarini bog'lovchi ekologik halqa.",
+      "description": "Green Ring loyihasi urban va eko turizmni birlashtirishga qaratilgan bo'lib, daraxt ekish, suv resurslarini tejash va ochiq sport maydonlarini barpo etishni o'z ichiga oladi. Koridor bo'ylab velosiped marshrutlari ham yaratilmoqda.",
+      "highlights": [
+        "26 km veloyo'lak",
+        "40 ming tup daraxt ekish",
+        "3 ta yangi eko-park"
+      ],
+      "impact": [
+        "Shahar havosining sifatini yaxshilash",
+        "Ekoturizm paketlari sonini oshirish",
+        "Aholi uchun yangi jamoat dam olish hududlari"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600&auto=format&fit=crop"
+      ]
+    },
+    {
+      "slug": "digital-tourism-command-center",
+      "name": "Digital Tourism Command Center",
+      "status": "Ishga tushirilgan",
+      "sector": "Digital infrastructure",
+      "budget": "95 mlrd so'm",
+      "timeline": "2023-2025",
+      "location": "Shahrisabz turizm boshqarmasi binosi",
+      "summary": "Turistik oqim, mehmonxona bandligi va tadbirlar kalendarini real vaqt rejimida boshqaruvchi raqamli markaz.",
+      "description": "Markaz shahar bo'yicha sayyohlar oqimi, transport yuklamasi va xizmatlar bandligini integratsiyalashgan panelda ko'rsatadi. Platforma marketing kampaniyalari samaradorligini ham o'lchab, tezkor qaror qabul qilishga yordam beradi.",
+      "highlights": [
+        "Real-time analitika paneli",
+        "API orqali mehmonxona ma'lumotlari integratsiyasi",
+        "Favqulodda holatlar uchun tezkor xabarnoma moduli"
+      ],
+      "impact": [
+        "Operatsion qarorlar tezligini oshirish",
+        "Sayyohlar uchun xizmat sifatini barqarorlashtirish",
+        "Raqamli boshqaruv uchun yagona standart"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1542384701-c0e46e0eda04?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Oqsaroy old maydoni",
+      "category": "Tarix"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Shahrisabzga kelgan sayyoh qiz",
+      "category": "Sayyohlar"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Hisorak tog' manzarasi",
+      "category": "Tabiat"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Tarixiy markazda sayr qilayotgan qiz",
+      "category": "Sayyohlar"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1572986481747-81ecb4c9ded6?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Tarixiy hudud arxitekturasi",
+      "category": "Arxitektura"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Shahar bo'ylab ekskursiyada sayyoh qiz",
+      "category": "Sayyohlar"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Yangi jamoat hududi loyihasi",
+      "category": "Infratuzilma"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop",
+      "alt": "Shahrisabz turizm fotosessiyasi",
+      "category": "Sayyohlar"
+    }
+  ]
+}

@@ -1,26 +1,302 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit);
+  --font-playfair: var(--font-playfair);
+
+  --color-background: #f1ece4;
+  --color-foreground: #13283a;
+  --color-primary: #0f4c75;
+  --color-secondary: #1d6f96;
+  --color-accent: #d7e6f2;
+  --color-dark: #0c2031;
+  --color-gold: #be9056;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f1ece4;
+  --foreground: #13283a;
+
+  --surface-0: #fffdf8;
+  --surface-1: #f7f2ea;
+  --surface-2: #efe7dc;
+
+  --text-main: #13283a;
+  --text-muted: #3f5263;
+
+  --brand-primary: #0f4c75;
+  --brand-secondary: #1d6f96;
+  --brand-gold: #be9056;
+
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 1.75rem;
+
+  --shadow-soft: 0 18px 40px -32px rgba(7, 25, 42, 0.45);
+  --shadow-card: 0 24px 56px -38px rgba(7, 25, 42, 0.65);
+  --shadow-strong: 0 36px 80px -56px rgba(4, 20, 35, 0.75);
+
+  --gradient-body:
+    radial-gradient(circle at 12% -5%, rgba(190, 144, 86, 0.2), transparent 34%),
+    radial-gradient(circle at 84% 0%, rgba(15, 76, 117, 0.16), transparent 36%),
+    var(--background);
+  --gradient-hero: linear-gradient(112deg, rgba(5, 18, 30, 0.9), rgba(11, 60, 89, 0.72), rgba(20, 18, 24, 0.8));
+  --gradient-header: linear-gradient(120deg, rgba(13, 38, 59, 0.9), rgba(16, 72, 101, 0.7), rgba(12, 17, 28, 0.82));
+
+  --nav-overlay-bg: rgba(7, 24, 39, 0.52);
+  --nav-overlay-border: rgba(255, 255, 255, 0.18);
+  --nav-solid-bg: rgba(245, 240, 232, 0.92);
+  --nav-solid-border: rgba(0, 0, 0, 0.12);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  margin: 0;
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
+  background: var(--gradient-body);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-outfit), "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.skip-link {
+  position: fixed;
+  left: 0.75rem;
+  top: -4rem;
+  z-index: 100;
+  border-radius: 999px;
+  background: var(--brand-primary);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.55rem 0.9rem;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+.section-wrap {
+  padding: 4.75rem 0;
+}
+
+.section-kicker {
+  color: color-mix(in oklab, var(--brand-primary) 80%, black);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: var(--color-dark);
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: clamp(1.9rem, 2.8vw, 3.2rem);
+  line-height: 1.12;
+  margin-top: 0.45rem;
+}
+
+.section-copy {
+  color: color-mix(in oklab, var(--color-dark) 72%, white);
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-top: 1rem;
+  max-width: 55ch;
+}
+
+.app-btn {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.875rem;
+  font-weight: 600;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 0.68rem 1.2rem;
+  transition: 0.22s ease;
+}
+
+.app-btn-primary {
+  background: var(--brand-primary);
+  border: 1px solid transparent;
+  color: #fff;
+}
+
+.app-btn-primary:hover {
+  background: var(--brand-secondary);
+}
+
+.app-btn-gold {
+  background: var(--brand-gold);
+  border: 1px solid transparent;
+  color: #fff;
+}
+
+.app-btn-gold:hover {
+  filter: brightness(1.05);
+}
+
+.app-btn-light {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  color: #fff;
+}
+
+.app-btn-light:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.app-btn-outline {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  color: var(--brand-primary);
+}
+
+.app-btn-outline:hover {
+  background: var(--brand-primary);
+  color: #fff;
+}
+
+.app-pill {
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.45rem 0.82rem;
+  text-transform: uppercase;
+}
+
+.app-pill-dark {
+  background: #0e2435;
+  color: #fff;
+}
+
+.app-pill-light {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  color: #334556;
+}
+
+.app-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+}
+
+.app-card-lift {
+  box-shadow: var(--shadow-card);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.app-card-lift:hover {
+  box-shadow: var(--shadow-strong);
+  transform: translateY(-4px);
+}
+
+.hero-overlay {
+  background: var(--gradient-hero);
+}
+
+.page-header-overlay {
+  background: var(--gradient-header);
+}
+
+.hero-glow-left,
+.hero-glow-right {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(60px);
+}
+
+.hero-glow-left {
+  background: rgba(190, 144, 86, 0.24);
+  height: 16rem;
+  left: -5rem;
+  top: 4rem;
+  width: 16rem;
+}
+
+.hero-glow-right {
+  background: rgba(15, 76, 117, 0.45);
+  bottom: 2rem;
+  height: 18rem;
+  right: -4.5rem;
+  width: 18rem;
+}
+
+.page-header-fade {
+  background: linear-gradient(180deg, rgba(241, 236, 228, 0), rgba(241, 236, 228, 0.96));
+}
+
+.nav-shell {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 50;
+  transition: 0.24s ease;
+}
+
+.nav-shell--overlay {
+  background: var(--nav-overlay-bg);
+  border-bottom: 1px solid var(--nav-overlay-border);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding-block: 0.95rem;
+}
+
+.nav-shell--solid {
+  background: var(--nav-solid-bg);
+  border-bottom: 1px solid var(--nav-solid-border);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding-block: 0.6rem;
+}
+
+.footer-surface {
+  background: linear-gradient(170deg, #081f31 0%, #0c2e47 58%, #092339 100%);
+}
+
+@media (max-width: 1024px) {
+  .section-wrap {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-wrap {
+    padding: 3.4rem 0;
+  }
+
+  .section-copy {
+    font-size: 0.96rem;
+    line-height: 1.75;
+  }
+
+  .hero-glow-left {
+    height: 11rem;
+    width: 11rem;
+  }
+
+  .hero-glow-right {
+    height: 13rem;
+    width: 13rem;
+  }
 }
