@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Clock3, Mail, MapPin, Phone } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { contact } from "@/data/site-content";
@@ -11,7 +11,7 @@ export const metadata: Metadata = buildMetadata({
     "Shahrisabz turizm va infratuzilma bo'yicha bog'lanish manzillari, telefonlar va ish vaqti.",
 });
 
-export const revalidate = 3600;
+
 
 export default function ContactPage() {
   const mailSubject = encodeURIComponent("Shahrisabz turizm bo'yicha murojaat");

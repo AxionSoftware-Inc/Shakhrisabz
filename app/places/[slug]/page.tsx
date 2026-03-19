@@ -13,7 +13,7 @@ interface PlacePageProps {
 }
 
 export const dynamicParams = false;
-export const revalidate = 3600;
+
 
 export function generateStaticParams() {
   return places.map((place) => ({ slug: place.slug }));

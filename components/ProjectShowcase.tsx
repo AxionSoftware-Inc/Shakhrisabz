@@ -24,7 +24,7 @@ export default function ProjectShowcase() {
             <Link
               href={`/projects/${project.slug}`}
               key={project.slug}
-              className="group block rounded-2xl border border-white/16 bg-white/6 p-6 backdrop-blur transition-transform duration-300 hover:-translate-y-1"
+              className="project-card group block rounded-2xl border border-white/16 p-6 transition-transform duration-300 hover:-translate-y-1"
             >
               <article>
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-gold/90">

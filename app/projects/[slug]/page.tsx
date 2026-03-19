@@ -13,7 +13,7 @@ interface ProjectPageProps {
 }
 
 export const dynamicParams = false;
-export const revalidate = 3600;
+
 
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));

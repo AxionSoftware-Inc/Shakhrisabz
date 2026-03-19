@@ -1,6 +1,8 @@
 ﻿import type { MetadataRoute } from "next";
 import { history, hotels, places, projects, site } from "@/data/site-content";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 

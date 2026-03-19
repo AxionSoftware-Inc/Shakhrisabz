@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import PageHeader from "@/components/PageHeader";
 import { gallery } from "@/data/site-content";
@@ -10,7 +10,7 @@ export const metadata: Metadata = buildMetadata({
   description: "Shahrisabz turizm obyektlari, mehmonxonalar va infratuzilma loyihalari fotogalereyasi.",
 });
 
-export const revalidate = 3600;
+
 
 const spans = [
   "md:col-span-2 md:row-span-2",

@@ -13,7 +13,7 @@ interface HotelPageProps {
 }
 
 export const dynamicParams = false;
-export const revalidate = 3600;
+
 
 export function generateStaticParams() {
   return hotels.map((hotel) => ({ slug: hotel.slug }));

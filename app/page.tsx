@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import HistorySection from "@/components/HistorySection";
 import HomeHighlights from "@/components/HomeHighlights";
@@ -14,7 +14,7 @@ export const metadata: Metadata = buildMetadata({
   pathname: "/",
 });
 
-export const revalidate = 3600;
+
 
 export default function Home() {
   const structuredData = {

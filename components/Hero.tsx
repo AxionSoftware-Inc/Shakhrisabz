@@ -41,7 +41,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="rounded-3xl border border-white/22 bg-white/10 p-6 backdrop-blur-xl">
+          <div className="hero-panel rounded-3xl border border-white/22 p-6">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/75">
               Real ko'rsatkichlar
             </p>

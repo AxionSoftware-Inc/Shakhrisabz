@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Landmark, NotebookPen, ScrollText } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
@@ -15,7 +15,7 @@ export const metadata: Metadata = buildMetadata({
   keywords: ["Shahrisabz tarixi", "Kesh", "UNESCO"],
 });
 
-export const revalidate = 3600;
+
 
 export default function HistoryPage() {
   const historyLd = {

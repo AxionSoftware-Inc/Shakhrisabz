@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import PageHeader from "@/components/PageHeader";
 import { about, hero } from "@/data/site-content";
 import { buildMetadata } from "@/lib/seo";
@@ -10,7 +10,7 @@ export const metadata: Metadata = buildMetadata({
     "Shahrisabz turizm va infratuzilma portalining missiyasi, qadriyatlari va ishlash tamoyillari.",
 });
 
-export const revalidate = 3600;
+
 
 export default function AboutPage() {
   return (

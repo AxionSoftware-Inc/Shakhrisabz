@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { MapPin, Star } from "lucide-react";
@@ -13,7 +13,7 @@ export const metadata: Metadata = buildMetadata({
     "Shahrisabz shahridagi mehmonxona va guesthouse variantlari, qulayliklar va narxlar bilan.",
 });
 
-export const revalidate = 3600;
+
 
 export default function HotelsPage() {
   return (

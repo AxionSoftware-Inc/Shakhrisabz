@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, Landmark, MapPin } from "lucide-react";
@@ -13,7 +13,7 @@ export const metadata: Metadata = buildMetadata({
     "Shahrisabz shahrida amalga oshirilayotgan turizm va infratuzilma loyihalari bo'yicha to'liq ma'lumot.",
 });
 
-export const revalidate = 3600;
+
 
 export default function ProjectsPage() {
   return (

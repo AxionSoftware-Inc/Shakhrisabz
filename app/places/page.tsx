@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Clock3, MapPin, Star } from "lucide-react";
@@ -13,7 +13,7 @@ export const metadata: Metadata = buildMetadata({
     "Shahrisabzdagi tarixiy obidalar, ziyorat maskanlari va ekoturizm yo'nalishlari katalogi.",
 });
 
-export const revalidate = 3600;
+
 
 export default function PlacesPage() {
   return (

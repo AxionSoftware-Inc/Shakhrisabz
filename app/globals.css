@@ -222,11 +222,11 @@ a {
   pointer-events: none;
   position: absolute;
   border-radius: 999px;
-  filter: blur(60px);
+  opacity: 0.9;
 }
 
 .hero-glow-left {
-  background: rgba(190, 144, 86, 0.24);
+  background: radial-gradient(circle, rgba(190, 144, 86, 0.22) 0%, rgba(190, 144, 86, 0) 72%);
   height: 16rem;
   left: -5rem;
   top: 4rem;
@@ -234,11 +234,21 @@ a {
 }
 
 .hero-glow-right {
-  background: rgba(15, 76, 117, 0.45);
+  background: radial-gradient(circle, rgba(15, 76, 117, 0.35) 0%, rgba(15, 76, 117, 0) 72%);
   bottom: 2rem;
   height: 18rem;
   right: -4.5rem;
   width: 18rem;
+}
+
+.hero-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.08));
+  box-shadow: 0 22px 60px -42px rgba(4, 20, 35, 0.72);
+}
+
+.project-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  box-shadow: 0 24px 56px -44px rgba(0, 0, 0, 0.5);
 }
 
 .page-header-fade {
@@ -256,8 +266,6 @@ a {
 .nav-shell--overlay {
   background: var(--nav-overlay-bg);
   border-bottom: 1px solid var(--nav-overlay-border);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   padding-block: 0.95rem;
 }
 
@@ -265,8 +273,6 @@ a {
   background: var(--nav-solid-bg);
   border-bottom: 1px solid var(--nav-solid-border);
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   padding-block: 0.6rem;
 }
 
